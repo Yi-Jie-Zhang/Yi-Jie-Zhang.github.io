@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yi-jie-zhang.github.io/p/0.%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-%E7%BB%AA%E8%AE%BA/</loc>
-    <lastmod>2025-11-25T22:03:01+08:00</lastmod>
-  </url><url>
     <loc>https://yi-jie-zhang.github.io/post/</loc>
+    <lastmod>2025-11-25T22:31:34+08:00</lastmod>
+  </url><url>
+    <loc>https://yi-jie-zhang.github.io/p/%E6%AF%9B%E7%AC%94%E4%B9%A6%E6%B3%95%E7%BB%83%E4%B9%A0/</loc>
+    <lastmod>2025-11-25T22:31:34+08:00</lastmod>
+  </url><url>
+    <loc>https://yi-jie-zhang.github.io/p/0.%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-%E7%BB%AA%E8%AE%BA/</loc>
     <lastmod>2025-11-25T22:03:01+08:00</lastmod>
   </url><url>
     <loc>https://yi-jie-zhang.github.io/p/github-%E5%9F%BA%E4%BA%8E%E4%BB%A4%E7%89%8C%E7%9A%84%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81/</loc>
